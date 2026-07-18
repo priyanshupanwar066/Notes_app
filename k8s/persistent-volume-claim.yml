@@ -1,0 +1,15 @@
+kind: PersistentVolumeClaim
+apiVersion: v1
+metadata:
+  name: mysql-pvc
+  namespace: notes-app
+
+spec:
+  accessModes:
+    - ReadWriteOnce
+
+  storageClassName: local-storage
+  
+  resources:
+    requests:
+      storage: 2Gi
